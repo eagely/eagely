@@ -1,22 +1,15 @@
-<h2 align="center">Hi 👋! I'm eagely</h2>
+### Hi, I'm eagely 👋
 
-###
+I'm building [Icy](https://github.com/eagely/icy), a pure functional programming language for scientific computing, written in Rust.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=eagely&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+Here's an example of what it looks like:
 
-###
+```hs
+map f [] = [];
+map f (cons x xs) = cons (f x) (map f xs);
 
-<div align="center">
-  
-# I’m no longer updating my repositories on GitHub, visit my Codeberg instead.
-  <a href="https://codeberg.org/eagely" target="_blank"><img src="https://img.shields.io/badge/Codeberg-Visit-blue?logo=codeberg&&style=for-the-badge" height="35" alt="discord logo" /></a>
-</div>
+enum Color { Red, Green, Blue };
 
-
-###
-
-
-
-###
+isWarm (cons (Color.Red | Color.Green) _) = true;
+isWarm _ = false;
+```
